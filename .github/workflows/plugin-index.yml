@@ -1,0 +1,12 @@
+name: Plugin index
+
+on:
+  pull_request:
+    paths: [README.md, .github/workflows/plugin-index.yml]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    uses: farfarfun-utools/.github/.github/workflows/plugin-index.yml@master
